@@ -3,7 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Impresiones y Llenado de Memorias Anita y Ale - Matanzas</title>
+    <title>Impresiones y Multimedia Anita y Ale - Matanzas</title>
+
+    <meta name="description" content="Impresiones y Multimedia Anita y Ale - Matanzas, Cuba. Impresión B/N y color, fotocopias, plasticado y memorias USB llenas de novelas, películas y música. Pide por WhatsApp.">
+    <meta name="keywords" content="impresiones, fotocopias, memorias usb, novelas, Matanzas, Cuba, plasticado, Anita y Ale">
+    <meta name="theme-color" content="#0a0a12">
+    <link rel="canonical" href="https://alfabravocarlie.github.io/Impresiones-y-multimedia/">
+    <link rel="icon" type="image/jpeg" href="https://alfabravocarlie.github.io/Impresiones-y-multimedia/og-image.jpg">
+    <link rel="apple-touch-icon" href="https://alfabravocarlie.github.io/Impresiones-y-multimedia/og-image.jpg">
+
+    <!-- Open Graph: esto hace que WhatsApp muestre la tarjeta con imagen al compartir el enlace -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CU">
+    <meta property="og:site_name" content="Impresiones y Multimedia Anita y Ale">
+    <meta property="og:title" content="Impresiones y Multimedia Anita y Ale - Matanzas">
+    <meta property="og:description" content="Impresión B/N y color, fotocopias, plasticado y memorias USB llenas de novelas, películas y música. Pide rápido por WhatsApp.">
+    <meta property="og:url" content="https://alfabravocarlie.github.io/Impresiones-y-multimedia/">
+    <meta property="og:image" content="https://alfabravocarlie.github.io/Impresiones-y-multimedia/og-image.jpg">
+    <meta property="og:image:secure_url" content="https://alfabravocarlie.github.io/Impresiones-y-multimedia/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Impresiones y Multimedia Anita y Ale - Matanzas, Cuba">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Impresiones y Multimedia Anita y Ale - Matanzas">
+    <meta name="twitter:description" content="Impresión B/N y color, fotocopias, plasticado y memorias USB llenas de contenido. Pide por WhatsApp.">
+    <meta name="twitter:image" content="https://alfabravocarlie.github.io/Impresiones-y-multimedia/og-image.jpg">
+
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7X8N809GZ"></script>
@@ -12,6 +40,13 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-B7X8N809GZ');
+    </script>
+
+        <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"LocalBusiness","name":"Impresiones y Multimedia Anita y Ale",
+    "description":"Impresión B/N y color, fotocopias, plasticado y llenado de memorias USB en Matanzas, Cuba.",
+    "url":"https://alfabravocarlie.github.io/Impresiones-y-multimedia/","telephone":"+5358682731","email":"sealpepe8@gmail.com",
+    "address":{"@type":"PostalAddress","streetAddress":"Calle 79 entre 272 y 276 #27413B","addressLocality":"Matanzas","addressCountry":"CU"}}
     </script>
 
     <!-- Google Fonts -->
@@ -352,6 +387,23 @@
         }
         .payment-icon { font-size: 2.5rem; margin-bottom: 10px; filter: drop-shadow(0 0 5px currentColor); }
 
+        
+        /* --- BOTÓN FLOTANTE WHATSAPP CON PULSO (llama la atención) --- */
+        @keyframes waPulse { 0% { box-shadow: 0 0 0 0 rgba(0,255,136,0.6);} 70% { box-shadow: 0 0 0 18px rgba(0,255,136,0);} 100% { box-shadow: 0 0 0 0 rgba(0,255,136,0);} }
+        .wa-float { animation: waPulse 2s infinite; }
+        .wa-float:hover { transform: scale(1.12) !important; }
+
+        
+        /* --- ELEMENTOS 3D: cubos de vidrio flotantes en el hero --- */
+        .cube3d { position: absolute; z-index: 0; opacity: 0.5; transform-style: preserve-3d; animation: floatCube 9s ease-in-out infinite; pointer-events: none; }
+        .cube3d .face { position: absolute; border: 1px solid rgba(0,242,255,0.35); background: rgba(0,242,255,0.04); backdrop-filter: blur(2px); }
+        @keyframes floatCube { 0%,100% { transform: translateY(0) rotateX(20deg) rotateY(20deg);} 50% { transform: translateY(-30px) rotateX(-15deg) rotateY(55deg);} }
+        /* Profundidad 3D en tarjetas al hover */
+        .tilt-card { transform-style: preserve-3d; will-change: transform; }
+        .price-card .fs-1, .team-member .fs-1 { transition: transform .4s ease; }
+        .price-card:hover .fs-1, .team-member:hover .fs-1 { transform: translateZ(40px); }
+        .hero-content { will-change: transform; }
+
         /* --- FOOTER --- */
         .footer { background-color: #050508; color: #888; padding: 60px 0 20px; border-top: 1px solid var(--glass-border); margin-top: 80px; }
         .footer a { color: #aaa; text-decoration: none; transition: all 0.3s ease; }
@@ -380,7 +432,7 @@
     <!-- === NAVEGACIÓN === -->
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
         <div class="container">
-            <a class="navbar-brand" href="#inicio"><i class="bi bi-printer-fill me-2"></i> Calidad Inigualable</a>
+            <a class="navbar-brand" href="#inicio"><i class="bi bi-printer-fill me-2"></i>Anita y Ale <small class="fw-light" style="font-size:0.7rem; letter-spacing:1px; color:#888;">IMPRESIONES Y MULTIMEDIA</small></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon bg-light"></span>
             </button>
@@ -391,10 +443,12 @@
                     <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
                     <li class="nav-item"><a class="nav-link" href="#estadisticas">Estadísticas</a></li>
                     <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proceso">Cómo trabajamos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#buscador">Catálogo</a></li>
                     <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
                     <li class="nav-item"><a class="nav-link" href="#faq">Preguntas</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-sm rounded-pill px-3" href="https://wa.me/+5358682731" target="_blank" style="background: var(--success-color); color: #000; font-weight: 600;"><i class="bi bi-whatsapp me-1"></i> Pedir ahora</a></li>
                 </ul>
             </div>
         </div>
@@ -403,12 +457,31 @@
     <!-- === HERO SECTION === -->
     <section id="inicio" class="hero-section">
         <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <h1 class="hero-title mb-3">Impresiones y Memorias Anita y Ale</h1>
+        <div class="cube3d" style="top:12%; left:6%; width:90px; height:90px; animation-delay:0s;">
+            <div class="face" style="width:90px;height:90px; transform: translateZ(45px);"></div>
+            <div class="face" style="width:90px;height:90px; transform: rotateY(90deg) translateZ(45px);"></div>
+            <div class="face" style="width:90px;height:90px; transform: rotateX(90deg) translateZ(45px);"></div>
+        </div>
+        <div class="cube3d" style="bottom:14%; right:8%; width:60px; height:60px; animation-delay:2s;">
+            <div class="face" style="width:60px;height:60px; transform: translateZ(30px);"></div>
+            <div class="face" style="width:60px;height:60px; transform: rotateY(90deg) translateZ(30px);"></div>
+            <div class="face" style="width:60px;height:60px; transform: rotateX(90deg) translateZ(30px);"></div>
+        </div>
+        <div class="cube3d" style="top:20%; right:14%; width:40px; height:40px; animation-delay:4s;">
+            <div class="face" style="width:40px;height:40px; transform: translateZ(20px);"></div>
+            <div class="face" style="width:40px;height:40px; transform: rotateY(90deg) translateZ(20px);"></div>
+            <div class="face" style="width:40px;height:40px; transform: rotateX(90deg) translateZ(20px);"></div>
+        </div>
+        <div class="container hero-content" id="heroContent">
+            <div class="mb-4"><span class="badge rounded-pill px-4 py-2" style="background: rgba(0,242,255,0.1); border: 1px solid rgba(0,242,255,0.4); color: var(--primary-color); font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase;">Matanzas · Cuba</span></div>
+            <h1 class="hero-title mb-3">Impresiones y Multimedia Anita y Ale</h1>
             <h2 class="display-6 fw-light mb-4" style="font-weight: 300;">
                 <span id="typewriter-text"></span><span class="typing-cursor">|</span>
             </h2>
             <div class="d-flex flex-column flex-md-row justify-content-center gap-3 mt-5">
+                <a href="https://wa.me/+5358682731?text=Hola%2C%20quiero%20solicitar%20un%20servicio%20de%20impresi%C3%B3n." target="_blank" class="magnetic-btn btn-neon-success btn-lg">
+                    <i class="bi bi-whatsapp me-2"></i> Pedir por WhatsApp
+                </a>
                 <a href="https://alfabravocarlie.github.io/Cargue/" target="_blank" class="magnetic-btn btn-neon-light btn-lg">
                     <i class="bi bi-box-seam me-2"></i> Ver Catálogo
                 </a>
@@ -419,6 +492,12 @@
                     <i class="bi bi-collection-play me-2"></i> Servicios
                 </a>
             </div>
+            <div class="mt-4">
+                <button type="button" onclick="compartirPagina()" class="btn btn-sm rounded-pill px-4" style="background: rgba(255,255,255,0.06); border: 1px solid var(--glass-border); color: #ccc;">
+                    <i class="bi bi-share me-2"></i> Compartir esta página
+                </button>
+            </div>
+
         </div>
     </section>
 
@@ -429,7 +508,7 @@
             <div class="row align-items-center">
                 <div class="col-lg-6 mb-4 mb-lg-0 text-center">
                     <div class="about-image-container">
-                        <img src="Impresiones.jpg" alt="Nuestra oficina" class="about-image">
+                        <img src="Impresiones-web.jpg" alt="Nuestra oficina" loading="lazy" class="about-image">
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -461,7 +540,7 @@
         <h2 class="section-title" data-aos="fade-up">Nuestro Equipo</h2>
         <div class="row g-4">
             <div class="col-md-6" data-aos="fade-right">
-                <div class="team-member">
+                <div class="team-member tilt-card">
                     <img src="https://ui-avatars.com/api/?name=Anita&background=0D6EFD&color=fff&size=128" alt="Anita" class="team-avatar">
                     <h4>Anita</h4>
                     <p class="fw-bold" style="color: var(--primary-color);">Impresiones y Atención</p>
@@ -469,7 +548,7 @@
                 </div>
             </div>
             <div class="col-md-6" data-aos="fade-left">
-                <div class="team-member">
+                <div class="team-member tilt-card">
                     <img src="https://ui-avatars.com/api/?name=Ale&background=25D366&color=fff&size=128" alt="Ale" class="team-avatar">
                     <h4>Ale</h4>
                     <p class="fw-bold" style="color: var(--success-color);">Edición y Tecnología</p>
@@ -520,7 +599,7 @@
             <div class="tab-pane fade show active" id="printing-panel" role="tabpanel">
                 <div class="text-center mb-5" data-aos="fade-down">
                     <p class="lead">¿Buscas una novela en especial?</p>
-                    <a href="https://github.com/alfabravocarlie/Cargue" target="_blank" class="magnetic-btn btn-neon-light rounded-pill px-5">
+                    <a href="https://alfabravocarlie.github.io/Cargue/" target="_blank" class="magnetic-btn btn-neon-light rounded-pill px-5">
                         <i class="bi bi-box-seam me-2"></i> Ver lista de Novelas
                     </a>
                 </div>
@@ -531,8 +610,8 @@
                         <div class="price-card h-100 text-center tilt-card">
                             <div class="mb-3" style="color: var(--primary-color);"><i class="bi bi-file-text fs-1"></i></div>
                             <h5 class="mb-4 fw-bold">Texto</h5>
-                            <div class="price-item justify-content-between px-4"><span>B/N</span><span class="price" id="price-texto-bn">$25</span></div>
-                            <div class="price-item justify-content-between px-4"><span>Color</span><span class="price" id="price-texto-color">$35</span></div>
+                            <div class="price-item justify-content-between px-4"><span>B/N</span><span class="price" id="price-texto-bn">$35</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Color</span><span class="price" id="price-texto-color">$45</span></div>
                         </div>
                     </div>
                     <!-- IMÁGENES -->
@@ -540,8 +619,8 @@
                         <div class="price-card h-100 text-center tilt-card">
                             <div class="mb-3" style="color: var(--primary-color);"><i class="bi bi-image fs-1"></i></div>
                             <h5 class="mb-4 fw-bold">Imágenes</h5>
-                            <div class="price-item justify-content-between px-4"><span>B/N</span><span class="price" id="price-imagen-bn">$60</span></div>
-                            <div class="price-item justify-content-between px-4"><span>Color</span><span class="price" id="price-imagen-color">$70</span></div>
+                            <div class="price-item justify-content-between px-4"><span>B/N</span><span class="price" id="price-imagen-bn">$70</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Color</span><span class="price" id="price-imagen-color">$80</span></div>
                         </div>
                     </div>
                     <!-- FOTOCOPIAS -->
@@ -549,17 +628,28 @@
                         <div class="price-card h-100 text-center tilt-card">
                             <div class="mb-3" style="color: var(--primary-color);"><i class="bi bi-file-earmark-copy fs-1"></i></div>
                             <h5 class="mb-4 fw-bold">Fotocopias</h5>
-                            <div class="price-item justify-content-between px-4"><span>B/N</span><span class="price" id="price-foto-bn">$60</span></div>
-                            <div class="price-item justify-content-between px-4"><span>Color</span><span class="price" id="price-foto-color">$70</span></div>
+                            <div class="price-item justify-content-between px-4"><span>B/N</span><span class="price" id="price-foto-bn">$80</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Color</span><span class="price" id="price-foto-color">$100</span></div>
                         </div>
                     </div>
                     <!-- ADICIONALES -->
                     <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
                         <div class="price-card h-100 text-center tilt-card">
                             <div class="mb-3" style="color: var(--accent-color);"><i class="bi bi-pencil-square fs-1"></i></div>
-                            <h5 class="mb-4 fw-bold">Adicionales</h5>
-                            <div class="price-item justify-content-between px-4"><span>Edición Simple</span><span class="price" id="price-edicion">$150</span></div>
-                            <div class="price-item justify-content-between px-4"><span>Edición compleja</span><span class="price" id="price-edicion-compleja">$250</span></div>
+                            <h5 class="mb-4 fw-bold">Edición</h5>
+                            <div class="price-item justify-content-between px-4"><span>Edición Simple</span><span class="price" id="price-edicion-simple">$250</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Edición Compleja</span><span class="price" id="price-edicion-compleja">$300</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Edición Super</span><span class="price" id="price-edicion-super">$600</span></div>
+                        </div>
+                    </div>
+                    <!-- SERVICIOS ADICIONALES -->
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="450">
+                        <div class="price-card h-100 text-center tilt-card">
+                            <div class="mb-3" style="color: var(--success-color);"><i class="bi bi-tools fs-1"></i></div>
+                            <h5 class="mb-4 fw-bold">Servicios adicionales</h5>
+                            <div class="price-item justify-content-between px-4"><span>Pegatina</span><span class="price" id="price-pegatina">$400</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Libreta de santos</span><span class="price" id="price-libreta">$300</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Mano de obra</span><span class="price" id="price-mano-obra">$500</span></div>
                         </div>
                     </div>
                     <!-- PLASTICADO -->
@@ -567,9 +657,9 @@
                         <div class="price-card h-100 text-center tilt-card">
                             <div class="mb-3" style="color: var(--warning-color);"><i class="bi bi-credit-card fs-1"></i></div>
                             <h5 class="mb-4 fw-bold">Plasticado</h5>
-                            <div class="price-item justify-content-between px-4"><span>Carnet</span><span class="price" id="price-plas-carnet">$250</span></div>
-                            <div class="price-item justify-content-between px-4"><span>1/2 Carta</span><span class="price" id="price-plas-medio">$350</span></div>
-                            <div class="price-item justify-content-between px-4"><span>Carta</span><span class="price" id="price-plas-carta">$700</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Carnet</span><span class="price" id="price-plas-carnet">$300</span></div>
+                            <div class="price-item justify-content-between px-4"><span>1/2 Carta</span><span class="price" id="price-plas-medio">$400</span></div>
+                            <div class="price-item justify-content-between px-4"><span>Carta</span><span class="price" id="price-plas-carta">$800</span></div>
                         </div>
                     </div>
                 </div>
@@ -580,9 +670,9 @@
                 <div class="row mb-5">
                     <div class="col-12" data-aos="zoom-in">
                         <div class="text-center p-5 rounded-4" style="background: rgba(0,255,136,0.05); border: 1px solid var(--glass-border);">
-                            <h3 class="mb-3 fw-bold">🔍 ¿No sabes qué pedir?</h3>
+                            <h3 class="mb-3 fw-bold">¿No sabes qué pedir?</h3>
                             <p class="mb-4">Consulta nuestro catálogo completo antes de pedir.</p>
-                            <a href="https://github.com/alfabravocarlie/Cargue" target="_blank" class="magnetic-btn btn-neon-success btn-lg rounded-pill">
+                            <a href="https://alfabravocarlie.github.io/Cargue/" target="_blank" class="magnetic-btn btn-neon-success btn-lg rounded-pill">
                                 <i class="bi bi-github me-2"></i> Catálogo Completo
                             </a>
                         </div>
@@ -598,8 +688,8 @@
                             <div class="price-item"><span>16 GB <small style="color: #666;">(14.4 real)</small></span><span class="price" id="price-mem-16gb">$250</span></div>
                             <div class="price-item"><span>32 GB <small style="color: #666;">(29.8 real)</small></span><span class="price" id="price-mem-32gb">$300</span></div>
                             <div class="price-item"><span>64 GB <small style="color: #666;">(59.6 real)</small></span><span class="price" id="price-mem-64gb">$350</span></div>
-                            <div class="price-item"><span>128 GB <small style="color: #666;">(119.2 real)</small></span><span class="price" id="price-mem-128gb">$700</span></div>
-                            <div class="price-item"><span>256 GB <small style="color: #666;">(238,4 real)</small></span><span class="price" id="price-mem-256gb">$1400</span></div>
+                            <div class="price-item"><span>128 GB <small style="color: #666;">(119.2 real)</small></span><span class="price" id="price-mem-128gb">$400</span></div>
+                            <div class="price-item"><span>256 GB <small style="color: #666;">(238,4 real)</small></span><span class="price" id="price-mem-256gb">$800</span></div>
                         </div>
                     </div>
                     <div class="col-lg-4" data-aos="fade-left">
@@ -621,12 +711,47 @@
         </div>
     </section>
 
+
+    <!-- === CÓMO TRABAJAMOS === -->
+    <section id="proceso" class="container my-5 py-5">
+        <h2 class="section-title" data-aos="fade-up">Cómo trabajamos</h2>
+        <p class="text-center mb-5" style="color:#bbb;" data-aos="fade-up">Un proceso simple, pensado para que pidas sin complicaciones.</p>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                <div class="price-card h-100 text-center tilt-card">
+                    <div class="mb-3"><span class="d-inline-flex align-items-center justify-content-center rounded-circle" style="width:60px;height:60px;background:rgba(0,242,255,0.1);border:1px solid var(--primary-color);font-weight:800;font-size:1.4rem;color:var(--primary-color);">1</span></div>
+                    <h5 class="mb-3 fw-bold">Escríbenos por WhatsApp</h5>
+                    <p style="color:#bbb;">Cuéntanos qué necesitas: impresión, fotocopia, edición o llenado de memoria. Te confirmamos precio y tiempo de entrega al momento.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+                <div class="price-card h-100 text-center tilt-card">
+                    <div class="mb-3"><span class="d-inline-flex align-items-center justify-content-center rounded-circle" style="width:60px;height:60px;background:rgba(112,0,255,0.1);border:1px solid var(--accent-color);font-weight:800;font-size:1.4rem;color:var(--accent-color);">2</span></div>
+                    <h5 class="mb-3 fw-bold">Envía tus archivos</h5>
+                    <p style="color:#bbb;">Mándanos tus documentos o elige el contenido de tu memoria desde nuestro catálogo. Revisamos que todo esté listo para producir.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="price-card h-100 text-center tilt-card">
+                    <div class="mb-3"><span class="d-inline-flex align-items-center justify-content-center rounded-circle" style="width:60px;height:60px;background:rgba(0,255,136,0.1);border:1px solid var(--success-color);font-weight:800;font-size:1.4rem;color:var(--success-color);">3</span></div>
+                    <h5 class="mb-3 fw-bold">Recoge tu pedido</h5>
+                    <p style="color:#bbb;">Te avisamos cuando esté listo. Pagas por Transfermóvil, Enzona, Etecsa o en efectivo al recoger.</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5" data-aos="zoom-in">
+            <a href="https://wa.me/+5358682731?text=Hola%2C%20quiero%20hacer%20un%20pedido." target="_blank" class="magnetic-btn btn-neon-success btn-lg rounded-pill">
+                <i class="bi bi-whatsapp me-2"></i> Iniciar mi pedido
+            </a>
+        </div>
+    </section>
+
     <!-- === BUSCADOR DE CATÁLOGO === -->
     <section id="buscador" class="container my-5 py-5">
         <h2 class="section-title" data-aos="fade-up">Buscador de Catálogo</h2>
         <div class="row justify-content-center">
             <div class="col-lg-8" data-aos="fade-up">
-                <div class="search-container-card">
+                <div class="search-container-card tilt-card">
                     <p class="text-center mb-4" style="color: #bbb;">Escribe el nombre de la novela, película o serie que buscas:</p>
                     <div class="input-group mb-4">
                         <input type="text" class="form-control form-control-lg" id="catalogSearchInput" style="background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); color: #fff;" placeholder="Ej: El Chema, Los Soprano...">
@@ -646,10 +771,10 @@
             <div class="carousel-inner">
                 <div class="carousel-item active">
                     <div class="d-flex justify-content-center">
-                        <div class="testimonial-card w-75 text-center">
-                            <p class="fst-italic mb-4" style="color: #ccc;">"Excelente servicio. Rápido, profesional y con precios muy competitivos. Definitivamente volveré."</p>
+                        <div class="testimonial-card w-75 text-center tilt-card">
+                            <div class="mb-3" style="color: var(--warning-color);"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="fst-italic mb-4" style="color: #ccc;">"Excelente servicio. Rápido, profesional y con precios muy competitivos. Definitivamente volveré."</p>
                             <div class="d-flex align-items-center justify-content-center">
-                                <img src="https://picsum.photos/seed/person1/80/80.jpg" alt="Pedro L." class="testimonial-avatar me-3">
+                                <img src="https://ui-avatars.com/api/?name=Pedro+L&background=00f2ff&color=0a0a12&size=80" alt="Pedro L." class="testimonial-avatar me-3">
                                 <div><strong>Pedro L.</strong><br><small class="text-muted">Cliente satisfecho</small></div>
                             </div>
                         </div>
@@ -657,10 +782,10 @@
                 </div>
                 <div class="carousel-item">
                     <div class="d-flex justify-content-center">
-                        <div class="testimonial-card w-75 text-center">
-                            <p class="fst-italic mb-4" style="color: #ccc;">"La mejor opción en Matanzas para llenar memorias USB. Tienen una gran variedad de contenido y el servicio es excelente."</p>
+                        <div class="testimonial-card w-75 text-center tilt-card">
+                            <div class="mb-3" style="color: var(--warning-color);"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="fst-italic mb-4" style="color: #ccc;">"La mejor opción en Matanzas para llenar memorias USB. Tienen una gran variedad de contenido y el servicio es excelente."</p>
                             <div class="d-flex align-items-center justify-content-center">
-                                <img src="https://picsum.photos/seed/person2/80/80.jpg" alt="María J." class="testimonial-avatar me-3">
+                                <img src="https://ui-avatars.com/api/?name=Maria+J&background=7000ff&color=fff&size=80" alt="María J." class="testimonial-avatar me-3">
                                 <div><strong>María J.</strong><br><small class="text-muted">Cliente satisfecho</small></div>
                             </div>
                         </div>
@@ -668,10 +793,10 @@
                 </div>
                 <div class="carousel-item">
                     <div class="d-flex justify-content-center">
-                        <div class="testimonial-card w-75 text-center">
-                            <p class="fst-italic mb-4" style="color: #ccc;">"He utilizado sus servicios tanto para impresión como para llenado de memorias y siempre he quedado muy satisfecho. ¡Recomendado!"</p>
+                        <div class="testimonial-card w-75 text-center tilt-card">
+                            <div class="mb-3" style="color: var(--warning-color);"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="fst-italic mb-4" style="color: #ccc;">"He utilizado sus servicios tanto para impresión como para llenado de memorias y siempre he quedado muy satisfecho. ¡Recomendado!"</p>
                             <div class="d-flex align-items-center justify-content-center">
-                                <img src="https://picsum.photos/seed/person3/80/80.jpg" alt="Luis A." class="testimonial-avatar me-3">
+                                <img src="https://ui-avatars.com/api/?name=Luis+A&background=00ff88&color=0a0a12&size=80" alt="Luis A." class="testimonial-avatar me-3">
                                 <div><strong>Luis A.</strong><br><small class="text-muted">Cliente satisfecho</small></div>
                             </div>
                         </div>
@@ -749,7 +874,7 @@
                                 </select>
                             </div>
                             <div class="alert alert-warning d-none" id="printingAlert" style="background: rgba(255, 193, 7, 0.1); border: 1px solid rgba(255, 193, 7, 0.3); color: #ffc107;">
-                                <small>💡 Envíanos el documento a imprimir por WhatsApp después de enviar el formulario.</small>
+                                <small><i class="bi bi-lightbulb me-1"></i> Envíanos el documento a imprimir por WhatsApp después de enviar el formulario.</small>
                             </div>
                         </div>
                         
@@ -795,25 +920,25 @@
                     <h5 class="mb-3 fw-bold" style="color: var(--success-color);">Métodos de Pago</h5>
                     <div class="row g-3 mb-4">
                         <div class="col-6">
-                            <div class="payment-method">
+                            <div class="payment-method tilt-card">
                                 <i class="bi bi-credit-card payment-icon" style="color: var(--primary-color);"></i>
                                 <span class="payment-name">Transfermóvil</span>
                             </div>
                         </div>
                         <div class="col-6">
-                            <div class="payment-method">
+                            <div class="payment-method tilt-card">
                                 <i class="bi bi-wallet2 payment-icon" style="color: var(--primary-color);"></i>
                                 <span class="payment-name">Enzona</span>
                             </div>
                         </div>
                         <div class="col-6">
-                            <div class="payment-method">
+                            <div class="payment-method tilt-card">
                                 <i class="bi bi-phone-vibrate payment-icon" style="color: var(--primary-color);"></i>
                                 <span class="payment-name">Etecsa</span>
                             </div>
                         </div>
                         <div class="col-6">
-                            <div class="payment-method">
+                            <div class="payment-method tilt-card">
                                 <i class="bi bi-cash payment-icon" style="color: var(--primary-color);"></i>
                                 <span class="payment-name">Efectivo</span>
                             </div>
@@ -821,8 +946,9 @@
                     </div>
                     
                     <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.8475633424166!2d-81.58565788509926!3d23.04927818494338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f1c7e5b1b1b1b1%3A0x1b1b1b1b1b1b!2sCalle%2079%20%26%20Calle%20272%2C%20Matanzas%2C%20Cuba!5e0!3m2!1ses!2s!4v1234567890" allowfullscreen loading="lazy" style="filter: invert(90%) hue-rotate(180deg);"></iframe>
+                        <iframe src="https://www.google.com/maps?q=Impresiones%20y%20multimedia%20Anita%20y%20Ale%2C%20Calle%2079%2C%20Matanzas%2C%20Cuba&ll=23.0473832,-81.574398&z=17&output=embed" allowfullscreen loading="lazy" style="filter: invert(90%) hue-rotate(180deg);"></iframe>
                     </div>
+                    <div class="text-center mt-3"><a href="https://www.google.com/maps/place/Impresiones+y+multimedia+Anita+y+Ale/@23.0473832,-81.574398,17z/" target="_blank" class="btn btn-sm rounded-pill px-4" style="background: rgba(0,242,255,0.1); border: 1px solid rgba(0,242,255,0.4); color: var(--primary-color);"><i class="bi bi-signpost-2 me-2"></i>Cómo llegar</a></div>
                 </div>
             </div>
         </div>
@@ -830,17 +956,40 @@
 
     <!-- === FOOTER === -->
     <footer class="footer">
-        <div class="container text-center">
-            <p class="mb-2">&copy; 2025 Impresiones y Llenado de Memorias Anita y Ale.</p>
-            <p class="mb-4">Hecho con ❤️ en Matanzas</p>
-            <div>
-                <a href="https://wa.me/+5358682731" target="_blank" class="mx-2"><i class="bi bi-whatsapp"></i> WhatsApp</a>
-                <a href="https://github.com/alfabravocarlie/Cargue" target="_blank" class="mx-2"><i class="bi bi-github"></i> GitHub</a>
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3" style="color:#fff;"><i class="bi bi-printer-fill me-2" style="color:var(--primary-color);"></i>Anita y Ale</h5>
+                    <p style="font-size:0.9rem;">Impresiones y Multimedia Anita y Ale. Impresión, edición, plasticado y llenado de memorias USB en Matanzas, Cuba.</p>
+                    <button type="button" onclick="compartirPagina()" class="btn btn-sm rounded-pill px-3 mt-2" style="background:rgba(255,255,255,0.06);border:1px solid var(--glass-border);color:#ccc;"><i class="bi bi-share me-2"></i>Compartir página</button>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3" style="color:#fff;">Enlaces</h5>
+                    <div class="d-flex flex-column gap-2" style="font-size:0.9rem;">
+                        <a href="#inicio">Inicio</a>
+                        <a href="#servicios">Servicios</a>
+                        <a href="#proceso">Cómo trabajamos</a>
+                        <a href="https://alfabravocarlie.github.io/Cargue/" target="_blank">Catálogo de novelas</a>
+                        <a href="#contacto">Contacto</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3" style="color:#fff;">Contacto</h5>
+                    <div class="d-flex flex-column gap-2" style="font-size:0.9rem;">
+                        <span><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary-color);"></i>Calle 79 entre 272 y 276, Matanzas, Cuba</span>
+                        <a href="https://wa.me/+5358682731" target="_blank"><i class="bi bi-whatsapp me-2" style="color:var(--success-color);"></i>+53 58682731</a>
+                        <span><i class="bi bi-envelope-fill me-2" style="color:var(--primary-color);"></i>sealpepe8@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+            <hr style="border-color: rgba(255,255,255,0.08);">
+            <div class="text-center pt-2 pb-3" style="font-size:0.85rem;">
+                <p class="mb-1">&copy; 2026 Impresiones y Multimedia Anita y Ale. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
 
-    <a href="https://wa.me/+5358682731" target="_blank" style="position: fixed; bottom: 30px; right: 30px; background-color: var(--success-color); color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; z-index: 1000; box-shadow: 0 0 20px var(--success-color); text-decoration: none; transition: transform 0.3s;"><i class="bi bi-whatsapp"></i></a>
+    <a href="https://wa.me/+5358682731" target="_blank" style="position: fixed; bottom: 30px; right: 30px; background-color: var(--success-color); color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; z-index: 1000; box-shadow: 0 0 20px var(--success-color); text-decoration: none; transition: transform 0.3s;" class="wa-float"><i class="bi bi-whatsapp"></i></a>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
@@ -913,6 +1062,18 @@
             canvas.height = window.innerHeight;
         });
 
+        // Parallax 3D del hero (solo dispositivos con mouse)
+        if (window.matchMedia('(pointer: fine)').matches) {
+            const hero = document.getElementById('heroContent');
+            const heroSection = document.querySelector('.hero-section');
+            heroSection.addEventListener('mousemove', (e) => {
+                const x = (e.clientX / window.innerWidth - 0.5) * 18;
+                const y = (e.clientY / window.innerHeight - 0.5) * 18;
+                hero.style.transform = `perspective(1000px) rotateY(${x}deg) rotateX(${-y}deg)`;
+            });
+            heroSection.addEventListener('mouseleave', () => { hero.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)'; });
+        }
+
         // Preloader
         window.addEventListener('load', () => {
             const preloader = document.getElementById('preloader');
@@ -922,7 +1083,7 @@
 
         // Typewriter Effect
         const textElement = document.getElementById('typewriter-text');
-        const phrases = ["Transformamos tus ideas", "Calidad Inigualable", "Matanzas, Cuba"];
+        const phrases = ["Impresión de alta calidad", "Memorias USB con el mejor contenido", "Atención personalizada en Matanzas"];
         let phraseIndex = 0; let charIndex = 0; let isDeleting = false;
         function type() {
             const currentPhrase = phrases[phraseIndex];
@@ -992,60 +1153,24 @@
 
         async function loadPrices() {
             try {
-                const response = await fetch('precios.json');
-                const data = await response.json();
-                preciosData = data; // Guardar en caché
-                updateUIPrices(data);
-                console.log("Precios cargados desde JSON correctamente.");
-            } catch (error) {
-                console.error("No se pudo cargar precios.json (o archivo no existe). Usando fallback.", error);
-                // Opcional: Si falla, podrías usar precios por defecto aquí
-            }
-        }
-
-        function updateUIPrices(data) {
-            // Actualizar Impresiones
-            document.getElementById('price-texto-bn').innerText = '$' + data.impresion.texto_bn;
-            document.getElementById('price-texto-color').innerText = '$' + data.impresion.texto_color;
-            document.getElementById('price-imagen-bn').innerText = '$' + data.impresion.imagen_bn;
-            document.getElementById('price-imagen-color').innerText = '$' + data.impresion.imagen_color;
-            document.getElementById('price-foto-bn').innerText = '$' + data.impresion.fotocopia_bn;
-            document.getElementById('price-foto-color').innerText = '$' + data.impresion.fotocopia_color;
-            document.getElementById('price-edicion').innerText = '$' + data.impresion.edicion;
-            document.getElementById('price-plas-carnet').innerText = '$' + data.impresion.plasticado_carnet;
-            document.getElementById('price-plas-medio').innerText = '$' + data.impresion.plasticado_medio;
-            document.getElementById('price-plas-carta').innerText = '$' + data.impresion.plasticado_carta;
-
-            // Actualizar Memorias
-            document.getElementById('price-mem-4gb').innerText = '$' + data.memoria.capacidad['4gb'];
-            document.getElementById('price-mem-8gb').innerText = '$' + data.memoria.capacidad['8gb'];
-            document.getElementById('price-mem-16gb').innerText = '$' + data.memoria.capacidad['16gb'];
-            document.getElementById('price-mem-32gb').innerText = '$' + data.memoria.capacidad['32gb'];
-            document.getElementById('price-mem-64gb').innerText = '$' + data.memoria.capacidad['64gb'];
-            document.getElementById('price-mem-128gb').innerText = '$' + data.memoria.capacidad['128gb'];
-            document.getElementById('price-cont-capitulos').innerText = '$' + data.memoria.contenido.capitulos + ' c/u';
-            document.getElementById('price-cont-musica').innerText = '$' + data.memoria.contenido.musica + ' / GB';
-        }
-
-        // --- FUNCIÓN DESCARGAR PRECIOS (LEIDA DESDE JSON) ---
-        async function downloadPrices(e) {
-            e.preventDefault();
-            let content = "";
-            
-            try {
                 // Intentamos leer el JSON para descargar la versión actualizada
                 const response = await fetch('precios.json');
                 const data = await response.json();
 
                 content = "LISTA DE PRECIOS - ANITA Y ALE (Actualizado)\n\n" +
                         "SERVICIOS DE IMPRESIÓN:\n" +
-                        "- Texto B/N: $" + data.impresion.texto_bn + "\n" +
-                        "- Texto Color: $" + data.impresion.texto_color + "\n" +
+                        "- Texto B/N: $" + data.impresion.texto_bn + " /hoja\n" +
+                        "- Texto Color: $" + data.impresion.texto_color + " /hoja\n" +
                         "- Imágenes B/N: $" + data.impresion.imagen_bn + "\n" +
                         "- Imágenes Color: $" + data.impresion.imagen_color + "\n" +
                         "- Fotocopias B/N: $" + data.impresion.fotocopia_bn + "\n" +
                         "- Fotocopias Color: $" + data.impresion.fotocopia_color + "\n" +
-                        "- Edición: $" + data.impresion.edicion + "\n" +
+                        "- Edición Simple: $" + data.impresion.edicion_simple + "\n" +
+                        "- Edición Compleja: $" + data.impresion.edicion_compleja + "\n" +
+                        "- Edición Super: $" + data.impresion.edicion_super + "\n" +
+                        "- Pegatina: $" + data.impresion.pegatina + "\n" +
+                        "- Libreta de santos: $" + data.impresion.libreta_santos + "\n" +
+                        "- Mano de obra: $" + data.impresion.mano_obra + "\n" +
                         "- Plasticado Carnet: $" + data.impresion.plasticado_carnet + "\n" +
                         "- Plasticado 1/2 Carta: $" + data.impresion.plasticado_medio + "\n" +
                         "- Plasticado Carta: $" + data.impresion.plasticado_carta + "\n\n" +
@@ -1056,18 +1181,19 @@
                         "- 32 GB: $" + data.memoria.capacidad['32gb'] + "\n" +
                         "- 64 GB: $" + data.memoria.capacidad['64gb'] + "\n" +
                         "- 128 GB: $" + data.memoria.capacidad['128gb'] + "\n" +
+                        "- 256 GB: $" + data.memoria.capacidad['256gb'] + "\n" +
                         "- Capítulos Novelas: $" + data.memoria.contenido.capitulos + " c/u\n" +
                         "- Música: $" + data.memoria.contenido.musica + " / GB";
 
             } catch (err) {
-                // Si falla (por ejemplo al abrir localmente el archivo), usamos valores por defecto
-                content = "LISTA DE PRECIOS - ANITA Y ALE (Predeterminado)\n\n" +
+                // Si falla, usamos la lista real del negocio
+                content = "LISTA DE PRECIOS - ANITA Y ALE\n\n" +
                         "SERVICIOS DE IMPRESIÓN:\n" +
-                        "- Texto B/N: $20\n" + "- Texto Color: $30\n" + "- Imágenes B/N: $40\n" + "- Imágenes Color: $50\n" + "- Fotocopias B/N: $50\n" + "- Fotocopias Color: $60\n" + "- Edición: $100\n" + "- Plasticado Carnet: $200\n" + "- Plasticado 1/2 Carta: $300\n" + "- Plasticado Carta: $600\n\n" +
+                        "- Texto B/N: $35 /hoja\n" + "- Texto Color: $45 /hoja\n" + "- Imágenes B/N: $70\n" + "- Imágenes Color: $80\n" + "- Fotocopias B/N: $80\n" + "- Fotocopias Color: $100\n" + "- Edición Simple: $250\n" + "- Edición Compleja: $300\n" + "- Edición Super: $600\n" + "- Pegatina: $400\n" + "- Libreta de santos: $300\n" + "- Mano de obra: $500\n" + "- Plasticado Carnet: $300\n" + "- Plasticado 1/2 Carta: $400\n" + "- Plasticado Carta: $800\n\n" +
                         "MEMORIAS USB:\n" +
-                        "- 4 GB: $50\n" + "- 8 GB: $100\n" + "- 16 GB: $150\n" + "- 32 GB: $200\n" + "- 64 GB: $250\n" + "- 128 GB: $300\n" +
+                        "- 4 GB: $100\n" + "- 8 GB: $150\n" + "- 16 GB: $250\n" + "- 32 GB: $300\n" + "- 64 GB: $350\n" + "- 128 GB: $400\n" + "- 256 GB: $800\n" +
                         "- Capítulos Novelas: $5 c/u\n" + "- Música: $100 / GB";
-                alert("No se pudo conectar para obtener la lista actual, descargando la lista por defecto.");
+                alert("No se pudo conectar para obtener la lista actual, descargando la lista del negocio.");
             }
 
             // Crear Blob para descarga
@@ -1080,6 +1206,18 @@
             a.click();
             document.body.removeChild(a);
             URL.revokeObjectURL(url);
+        }
+
+
+        // --- COMPARTIR LA PÁGINA (botón Compartir + botón "Compartir" del footer) ---
+        const PAGE_URL = 'https://alfabravocarlie.github.io/Impresiones-y-multimedia/';
+        function compartirPagina() {
+            const texto = encodeURIComponent('Mira esta página: Impresiones y Multimedia Anita y Ale (Matanzas) - ' + PAGE_URL);
+            if (navigator.share) {
+                navigator.share({ title: 'Impresiones y Multimedia Anita y Ale', text: 'Impresión, fotocopias y memorias USB en Matanzas', url: PAGE_URL }).catch(() => {});
+            } else {
+                window.open('https://wa.me/?text=' + texto, '_blank');
+            }
         }
 
         // --- BÚSQUEDA EN VIVO (OPTIMIZADA) ---
