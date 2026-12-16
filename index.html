@@ -77,25 +77,41 @@
             --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
         }
 
-        html { scroll-behavior: smooth; }
+        html {
+            scroll-behavior: smooth;
+            overflow-x: clip;
+            max-width: 100%;
+        }
 
         body {
             font-family: 'Roboto', sans-serif;
             background-color: var(--bg-dark);
             color: #e0e0e0;
-            overflow-x: hidden;
+            overflow-x: clip;
+            max-width: 100%;
             position: relative;
+        }
+
+        section, footer, .container {
+            max-width: 100%;
+        }
+        section {
+            overflow-x: clip;
+        }
+        .contact-info, .footer, .price-item, a {
+            overflow-wrap: anywhere;
         }
 
         h1, h2, h3, h4, h5, h6, .navbar-brand { font-family: 'Outfit', sans-serif !important; }
 
         /* --- FONDO DE PARTÍCULAS (CANVAS) --- */
         #particles-canvas {
-            position: absolute;
+            position: fixed;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
+            max-width: 100vw;
             z-index: -1;
             pointer-events: none;
         }
@@ -172,7 +188,7 @@
         .hero-content { position: relative; z-index: 2; }
         
         .hero-title {
-            font-size: 4rem; font-weight: 800; margin-bottom: 1rem;
+            font-size: clamp(1.9rem, 6.5vw, 4rem); font-weight: 800; margin-bottom: 1rem; overflow-wrap: break-word;
             text-shadow: 0 0 30px rgba(0, 242, 255, 0.4);
             background: -webkit-linear-gradient(45deg, var(--primary-color), var(--accent-color));
             -webkit-background-clip: text; -webkit-text-fill-color: transparent;
@@ -409,8 +425,23 @@
         .footer a:hover { color: var(--primary-color); text-shadow: 0 0 10px var(--primary-color); }
 
         @media (max-width: 768px) {
-            .hero-title { font-size: 2.5rem; }
+            .hero-section { background-attachment: scroll; padding: 90px 0 60px; min-height: auto; }
+            .hero-title { font-size: clamp(1.85rem, 7.2vw, 2.5rem); }
             .stat-item h3 { font-size: 2.5rem; }
+            .navbar-brand {
+                font-size: 1.05rem;
+                white-space: normal;
+                line-height: 1.2;
+                max-width: calc(100% - 60px);
+            }
+            .navbar-brand small { display: block; font-size: 0.62rem !important; margin-top: 2px; }
+            .about-section { padding: 24px 18px; }
+            .search-container-card { padding: 24px 16px; }
+            .price-card { padding: 22px 16px; }
+            .price-item.px-4 { padding-left: 0.5rem !important; padding-right: 0.5rem !important; gap: 8px; }
+            .testimonial-card { padding: 24px 16px; margin: 10px 0; width: 100% !important; }
+            .magnetic-btn { padding: 12px 24px; max-width: 100%; }
+            .cube3d { display: none; }
         }
     </style>
 </head>
@@ -431,7 +462,7 @@
     <!-- === NAVEGACIÓN === -->
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
         <div class="container">
-            <a class="navbar-brand" href="#inicio"><i class="bi bi-printer-fill me-2"></i>Anita y Ale <small class="fw-light" style="font-size:0.7rem; letter-spacing:1px; color:#888;">IMPRESIONES Y MULTIMEDIA</small></a>
+            <a class="navbar-brand me-2" href="#inicio"><i class="bi bi-printer-fill me-2"></i>Anita y Ale <small class="fw-light" style="font-size:0.7rem; letter-spacing:1px; color:#888;">IMPRESIONES Y MULTIMEDIA</small></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
